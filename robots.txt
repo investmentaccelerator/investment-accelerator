@@ -1,0 +1,12 @@
+# robots.txt for Investment Accelerator
+# https://invest-accelerator.com/
+
+# Allow all search engines to crawl the entire site
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://invest-accelerator.com/sitemap.xml
+
+# Disallow access to private directories (if any)
+# Disallow: /private/
